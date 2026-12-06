@@ -1,0 +1,10 @@
+{
+  "app_name": "Smart Dictionary",
+  "latest_version_code": 2,
+  "latest_version_name": "2.0",
+  "force_update": false,
+  "maintenance_mode": false,
+  "update_url": "https://smartapp-store.netlify.app",
+  "title": "New Version Available",
+  "message": "A newer version of Smart Dictionary with more words and quiz improvements is available."
+}
