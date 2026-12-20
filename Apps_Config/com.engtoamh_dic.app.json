@@ -1,1 +1,13 @@
-t
+{
+  "app_name": "Smart Dictionary",
+  "latest_version_code": 1,
+  "latest_version_name": "1",
+  "force_update": false,
+  "maintenance_mode": false,
+  "update_url": "https://smartappstore.netlify.app",
+  "title": "New Version Available",
+  "message": "A newer version of Smart Dictionary with more words and quiz improvements is available.",
+  "promo_enabled": true,
+  "promo_image_url": "https://smartappstore.netlify.app/cad.jpg",
+  "promo_url": "https://t.me/Bini_AppStore_For_Ethiopian"
+}
